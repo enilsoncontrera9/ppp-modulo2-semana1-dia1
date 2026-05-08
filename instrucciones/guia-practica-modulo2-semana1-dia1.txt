@@ -75,7 +75,7 @@ http://localhost:3000/avisos
 
 node cliente-post.js
 
-11. Modificar el mensaje de bienvenida en server.js
+11. Modificar el mensaje de bienvenida en server.js 
 
 12. Detener el servidor con Ctrl + C
 

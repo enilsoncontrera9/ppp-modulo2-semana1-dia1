@@ -1,12 +1,13 @@
 Reflexión sobre comunicación digital responsable – Módulo 2 Semana 1 Día 1
 
-Nombre del estudiante:
-Fecha:
-Nombre de la rama:
+Nombre del estudiante: Enilson Rafael Contreras Prieto
+Fecha: 08/05/2026
+Nombre de la rama: enilson_contreras
 
 Escribe una reflexión de 6 a 8 líneas respondiendo:
 
-¿Por qué una comunidad necesita herramientas digitales que permitan publicar información clara, recibir propuestas y responder con responsabilidad?
+¿Por qué una comunidad necesita herramientas digitales que permitan publicar información clara, recibir propuestas y 
+responder con responsabilidad?
 
 En tu respuesta menciona al menos dos de estas ideas:
 
@@ -18,4 +19,9 @@ En tu respuesta menciona al menos dos de estas ideas:
 - lenguaje claro
 - transparencia
 
-Respuesta:
+Respuesta: Yo pienso que estas herramientas digitales ayudan mucho a la comunidad porque permiten que 
+las personas estén informadas y puedan expresar sus ideas o propuestas. También sirven para que la 
+información llegue más clara y no se formen rumores o confusiones, ademas cuando las personas responden con respeto 
+y responsabilidad se crea más confianza entre todos y esto ayuda a tener una mejor convivencia digital 
+porque las personas aprenden a comunicarse de buena manera. Por otra parte, la participación ciudadana también es 
+importante, ya que así todos pueden opinar y sentirse parte de las decisiones que se toman en la comunidad.
